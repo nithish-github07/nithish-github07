@@ -25,7 +25,7 @@
 
 ---
 ### Featured Projects
-**[Policy Conflict & Staleness Detector](https://github.com/nithish-github07/Policy-Conflict-Staleness-Detector)**
+**[Policy Conflict & Staleness Detector](https://github.com/nithish-github07/Policy-Conflict-Staleness-Detector)** - Société Générale Hackathon
 - Developed a FastAPI-based backend using Python, Sentence-Transformers, and PyTorch for semantic policy analysis, conflict detection, and redundancy identification.
 - Implemented NetworkX-based compliance graphs and NLP-driven policy search, with an interactive frontend using HTML, CSS, JavaScript, and D3.js.
 
@@ -61,9 +61,6 @@
 ---
 
 ### GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nithish-github07&show_icons=true&theme=dracula" alt="GitHub stats" />
-</p>
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=nithish-github07&theme=dracula" alt="GitHub Streak" />
