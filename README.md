@@ -1,13 +1,13 @@
 <h1 align="center">Hello! I am NITHISH S</h1>
-<h3 align="center">Passionate Programmer | Student at PSG College of Technology</h3>
+<h3 align="center">Full-Stack Developer | Student at PSG College of Technology</h3>
 
 ---
 
 ### About Me
-- Third-year Computer Science student from **PSG College of Technology**, actively preparing for placements at top product-based companies
+- Third-year Computer Science student from **PSG College of Technology**, actively preparing for placements at product-based companies
 - Hands-on experience **building and deploying full-stack applications**  
 - I regularly solve coding challenges on **LeetCode** to strengthen my problem-solving and algorithmic thinking.
-- I’m currently improving my skills in **Java, Data Structures and Full Stack Web Development**  
+- I’m currently improving my skills in **Java, Data Structures, Full Stack Web Development and AI/ML**  
 - Feel free to reach me at **nithi4527@gmail.com**  
 
 ---
@@ -25,11 +25,17 @@
 
 ---
 ### Featured Projects
-**[Applyo](https://github.com/nithish-github07/Applyo)** — MERN Stack Job Portal
-- A full-stack job portal built with React, Node.js/Express, and MongoDB Atlas. Deployed with frontend on Vercel and backend on Render, with custom fixes for API routing and rate-limiter proxy configuration.
+**[Policy Conflict & Staleness Detector](https://github.com/nithish-github07/Policy-Conflict-Staleness-Detector)**
+- Developed a FastAPI-based backend using Python, Sentence-Transformers, and PyTorch for semantic policy analysis, conflict detection, and redundancy identification.
+- Implemented NetworkX-based compliance graphs and NLP-driven policy search, with an interactive frontend using HTML, CSS, JavaScript, and D3.js.
 
 **[SkillBridge](https://github.com/nithish-github07/SkillBridge)** - AI-Powered Personalized Learning Path Generator
 - Developed RESTful backend APIs for an AI-powered personalized learning platform using Node.js, Express.js, and MongoDB.
+
+**[Applyo](https://github.com/nithish-github07/Applyo)** — MERN Stack Job Portal
+- A full-stack job portal built with React, Node.js/Express, and MongoDB Atlas. Deployed with frontend on Vercel and backend on Render, with custom fixes for API routing and rate-limiter proxy configuration.
+
+
 
 ---
 
